@@ -1,88 +1,140 @@
 /*
-Problem:
-Print elements of a 2D matrix in spiral order.
+============================================================
+Topic: Spiral Matrix Traversal
+============================================================
 
-Explanation:
-A spiral traversal prints the matrix layer by layer:
+Concept Explanation:
 
-1. Print top row
-2. Print right column
-3. Print bottom row
-4. Print left column
+Spiral traversal of a matrix means printing elements of a
+2D array in spiral order.
 
-Then move inward and repeat until all elements are printed.
+Instead of reading rows sequentially, we move in layers:
 
-Example Matrix:
+1. Left → Right across the top row
+2. Top → Bottom along the right column
+3. Right → Left across the bottom row
+4. Bottom → Top along the left column
 
-1  2  3
-4  5  6
-7  8  9
+After completing one layer, we shrink the boundaries and
+repeat the process for the inner matrix.
+
+------------------------------------------------------------
+
+Problem Statement
+
+Given a 2D matrix, print the elements in spiral order.
+
+Example
+
+Input Matrix:
+
+1  2  3  4
+5  6  7  8
+9 10 11 12
 
 Spiral Output:
-1 2 3 6 9 8 7 4 5
 
-Time Complexity:
-O(n * m)
+1 2 3 4 8 12 11 10 9 5 6 7
 
-Space Complexity:
+------------------------------------------------------------
+
+Algorithm Idea
+
+Maintain four boundaries:
+
+startRow
+endRow
+startCol
+endCol
+
+Process the matrix in four directions:
+
+Top Row
+Right Column
+Bottom Row
+Left Column
+
+Then shrink the boundaries and repeat.
+
+------------------------------------------------------------
+
+Time Complexity
+
+O(n × m)
+
+Every element is visited exactly once.
+
+Space Complexity
+
 O(1)
+
+No extra memory required.
+
+============================================================
 */
 
 public class SpiralMatrix {
 
-    // Function to print matrix in spiral order
-    public static void printSpiral(int[][] matrix) {
+    public static void printSpiral(int matrix[][]) {
 
         int startRow = 0;
         int endRow = matrix.length - 1;
-        int startColumn = 0;
-        int endColumn = matrix[0].length - 1;
 
-        while (startRow <= endRow && startColumn <= endColumn) {
+        int startCol = 0;
+        int endCol = matrix[0].length - 1;
 
-            // Print top row
-            for (int column = startColumn; column <= endColumn; column++) {
-                System.out.print(matrix[startRow][column] + " ");
+        // Continue while boundaries do not overlap
+        while (startRow <= endRow && startCol <= endCol) {
+
+            // Top Row (Left → Right)
+            for (int j = startCol; j <= endCol; j++) {
+                System.out.print(matrix[startRow][j] + " ");
             }
 
-            // Print right column
-            for (int row = startRow + 1; row <= endRow; row++) {
-                System.out.print(matrix[row][endColumn] + " ");
+            // Right Column (Top → Bottom)
+            for (int i = startRow + 1; i <= endRow; i++) {
+                System.out.print(matrix[i][endCol] + " ");
             }
 
-            // Print bottom row
-            for (int column = endColumn - 1; column >= startColumn; column--) {
-                if (startRow == endRow) {
+            // Bottom Row (Right → Left)
+            for (int j = endCol - 1; j >= startCol; j--) {
+
+                // Avoid duplicate row traversal
+                if (startRow == endRow)
                     break;
-                }
-                System.out.print(matrix[endRow][column] + " ");
+
+                System.out.print(matrix[endRow][j] + " ");
             }
 
-            // Print left column
-            for (int row = endRow - 1; row >= startRow + 1; row--) {
-                if (startColumn == endColumn) {
+            // Left Column (Bottom → Top)
+            for (int i = endRow - 1; i >= startRow + 1; i--) {
+
+                // Avoid duplicate column traversal
+                if (startCol == endCol)
                     break;
-                }
-                System.out.print(matrix[row][startColumn] + " ");
+
+                System.out.print(matrix[i][startCol] + " ");
             }
 
+            // Shrink boundaries
             startRow++;
             endRow--;
-            startColumn++;
-            endColumn--;
+            startCol++;
+            endCol--;
         }
 
         System.out.println();
     }
 
-    public static void main(String[] args) {
+    public static void main(String args[]) {
 
-        int[][] matrix = {
+        int matrix[][] = {
             {1, 2, 3, 4},
             {5, 6, 7, 8},
-            {9, 10, 11, 12},
-            {13, 14, 15, 16}
+            {9, 10, 11, 12}
         };
+
+        System.out.println("Spiral Traversal:");
 
         printSpiral(matrix);
     }
