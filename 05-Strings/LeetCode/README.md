@@ -8,3 +8,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | # | Problem | Difficulty | Status |
 |---|---------|------------|--------|
 | 344 | [Reverse String](0344-ReverseString.java) | Easy | Accepted |
+| 242 | [Valid Anagram](0242-ValidAnagram.java) | Easy | Accepted |
