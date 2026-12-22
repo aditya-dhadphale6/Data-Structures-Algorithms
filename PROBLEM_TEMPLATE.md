@@ -33,6 +33,6 @@ public class MaximumSubarray {
 ```
 
 ## Naming
-- LeetCode problem: `0053-MaximumSubarray.java` inside its topic folder.
+- LeetCode problem: `0053-MaximumSubarray.java` inside its topic folder's `LeetCode/` subfolder, e.g. `01-Arrays/LeetCode/0053-MaximumSubarray.java`. Class and self-studied LeetCode problems both go there; mark the source in the header.
 - Concept implementation: `BubbleSort.java`, `BinarySearch.java` inside its topic folder.
 - One problem, one file, one place. No duplicates across folders.

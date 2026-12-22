@@ -2,7 +2,7 @@
 
 Topic-wise Data Structures and Algorithms implementations in Java, with explanation and time/space complexity analysis for each problem.
 
-Built as part of my **24 until 24** run: consistent problem solving, documented in public.
+Consistent, documented problem solving — concept implementations, class problems and LeetCode solutions.
 
 ## Completed topics
 - `00-Functions` — product, factorial, binomial coefficient, prime checks
@@ -15,11 +15,12 @@ Built as part of my **24 until 24** run: consistent problem solving, documented 
 - `07-Time-Space-Complexity` — complexity examples and recurrence relations
 
 ## How problems are organised
-Class problems, concept implementations and LeetCode solutions live together
-by topic — one repo, one place per problem. LeetCode files are named with the
-problem number (for example `0053-MaximumSubarray.java`) and every problem
-file keeps the brute-force learning version next to the optimal version, with
-complexity notes. See `PROBLEM_TEMPLATE.md`.
+One repo, organised by topic. Concept implementations live in the topic
+folder root. Every topic folder has a `LeetCode/` subfolder holding that
+topic's LeetCode problems — both class problems and self-studied ones — named
+with the problem number (for example `01-Arrays/LeetCode/0053-MaximumSubarray.java`).
+Every problem file keeps the brute-force learning version next to the optimal
+version, with complexity notes. See `PROBLEM_TEMPLATE.md`.
 
 ## Roadmap (not yet completed)
 Recursion & backtracking · Linked lists · Stack & queue · Hashing · Trees & BST ·
