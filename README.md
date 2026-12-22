@@ -14,8 +14,12 @@ Built as part of my **24 until 24** run: consistent problem solving, documented 
 - `06-Bit-Manipulation` — bit operations, count set bits, fast exponentiation
 - `07-Time-Space-Complexity` — complexity examples and recurrence relations
 
-## LeetCode
-- `LeetCode/` — problems I solve on LeetCode in Java, with approach and complexity notes
+## How problems are organised
+Class problems, concept implementations and LeetCode solutions live together
+by topic — one repo, one place per problem. LeetCode files are named with the
+problem number (for example `0053-MaximumSubarray.java`) and every problem
+file keeps the brute-force learning version next to the optimal version, with
+complexity notes. See `PROBLEM_TEMPLATE.md`.
 
 ## Roadmap (not yet completed)
 Recursion & backtracking · Linked lists · Stack & queue · Hashing · Trees & BST ·
