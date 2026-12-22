@@ -10,3 +10,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 1 | [Two Sum](0001-TwoSum.java) | Easy | Accepted |
 | 26 | [Remove Duplicates from Sorted Array](0026-RemoveDuplicatesFromSortedArray.java) | Easy | Accepted |
 | 704 | [Binary Search](0704-BinarySearch.java) | Easy | Accepted |
+| 217 | [Contains Duplicate](0217-ContainsDuplicate.java) | Easy | Accepted |
