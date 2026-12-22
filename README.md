@@ -1,145 +1,31 @@
 # Data Structures & Algorithms
 
-A structured and comprehensive implementation of core Computer Science concepts in Java.
+Topic-wise Data Structures and Algorithms implementations in Java, with explanation and time/space complexity analysis for each problem.
 
-This repository documents a disciplined, topic-wise mastery of Data Structures, Algorithms, Problem Solving, and Complexity Analysis — built with consistency and depth.
+Built as part of my **24 until 24** run: consistent problem solving, documented in public.
 
----
+## Completed topics
+- `00-Functions` — product, factorial, binomial coefficient, prime checks
+- `01-Arrays` — linear/binary search, largest element, pairs, reverse array
+- `02-Arrays-Part-2` — Kadane's algorithm, trapping rainwater, buy & sell stocks, prefix sums
+- `03-Sorting` — bubble, selection, insertion and counting sort
+- `04-2D-Arrays` — spiral matrix, diagonal sum, rotate matrix, search in sorted matrix
+- `05-Strings` — palindrome, largest string, shortest path, string compression basics
+- `06-Bit-Manipulation` — bit operations, count set bits, fast exponentiation
+- `07-Time-Space-Complexity` — complexity examples and recurrence relations
 
-## Language
-- Java
+## LeetCode
+- `LeetCode/` — problems I solve on LeetCode in Java, with approach and complexity notes
 
----
-
-## Structure & Roadmap
-
-The repository is organized in a progressive sequence — from fundamentals to advanced topics.
-
-### 1. Arrays
-- Linear Search
-- Binary Search
-- Reverse Array
-- Subarrays
-- Kadane’s Algorithm
-- Trapping Rainwater
-- Buy & Sell Stocks
-- Sorting Algorithms
-- 2D Arrays & Matrix Problems
-
-### 2. Strings
-- String Operations
-- Palindrome Problems
-- Substring & Comparison
-- StringBuilder
-- Compression Problems
-
-### 3. Bit Manipulation
-- Bitwise Operators
-- Power of 2
-- Fast Exponentiation
-- Bit Updates & Masks
-
-### 4. Object Oriented Programming
-- Encapsulation
-- Inheritance
-- Polymorphism
-- Abstraction
-- Interfaces
-- Java Packages
-
-### 5. Recursion & Backtracking
-- Basic Recursion Problems
-- Tower of Hanoi
-- N-Queens
-- Sudoku Solver
-- Subsets & Permutations
-
-### 6. Divide & Conquer
-- Merge Sort
-- Quick Sort
-- Rotated Array Search
-
-### 7. Linked Lists
-- Singly, Doubly, Circular
-- Cycle Detection
-- Merge Sort on LL
-- ZigZag LL
-
-### 8. Stack & Queue
-- Stack Span
-- Next Greater Element
-- Valid Parentheses
-- Circular Queue
-- Deque
-
-### 9. Greedy Algorithms
-- Activity Selection
-- Fractional Knapsack
-- Job Sequencing
-- Indian Coins
-
-### 10. Trees & Binary Search Trees
-- Traversals
-- Diameter
-- LCA
-- Balanced BST
-- AVL & Red-Black Trees
-
-### 11. Heaps & Priority Queue
-- Heap Implementation
-- Heap Sort
-- Sliding Window Maximum
-
-### 12. Hashing
-- HashMap Implementation
-- Majority Element
-- Subarray Sum Problems
-
-### 13. Tries
-- Prefix Problems
-- Word Break
-- Unique Substrings
-
-### 14. Graphs
-- BFS / DFS
-- Cycle Detection
-- Topological Sort
-- Dijkstra
-- Bellman Ford
-- Prim’s / Kruskal
-- DSU
-
-### 15. Dynamic Programming
-- Climbing Stairs
-- Knapsack Variants
-- LCS
-- Edit Distance
-- Matrix Chain Multiplication
-- Catalan Numbers
-
-### 16. Segment Trees
-- Build
-- Query
-- Update
-- Max/Min Segment Trees
-
----
+## Roadmap (not yet completed)
+Recursion & backtracking · Linked lists · Stack & queue · Hashing · Trees & BST ·
+Heaps · Tries · Graphs · Dynamic programming · Greedy algorithms
 
 ## Approach
+Each problem follows the same pattern:
+- Clear implementation with explanation comments
+- Brute force → better → optimal, where it applies
+- Time and space complexity stated
 
-Each problem follows:
-
-- Clear implementation
-- Optimized solution strategy
-- Time & Space Complexity analysis
-- Progressive refinement (Brute → Better → Optimal)
-
----
-
-## Objective
-
-To build strong problem-solving ability and algorithmic thinking through daily, structured implementation.
-
-Consistency over intensity.
-Depth over shortcuts.
-Mastery over memorization.
+## LeetCode
+[leetcode.com/u/aditya-dhadphale](https://leetcode.com/u/aditya-dhadphale/)
