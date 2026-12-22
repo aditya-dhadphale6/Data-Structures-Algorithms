@@ -2,11 +2,11 @@
 
 LeetCode problems for this topic: class problems and self-studied problems together.
 
-Each file is named with the problem number, for example `0053-MaximumSubarray.java`,
-and follows the format in `../../PROBLEM_TEMPLATE.md`: brute-force learning version,
-optimal submitted version, and time/space complexity.
+Each file is named with the problem number and follows the format in `../../PROBLEM_TEMPLATE.md`: approach, accepted solution, and time/space complexity.
 
 ## Solved
-| # | Problem | Difficulty | Source | Status |
-|---|---------|------------|--------|--------|
-| — | To be indexed as solutions are re-added | — | Class / Self-study | — |
+| # | Problem | Difficulty | Status |
+|---|---------|------------|--------|
+| 1 | [Two Sum](0001-TwoSum.java) | Easy | Accepted |
+| 26 | [Remove Duplicates from Sorted Array](0026-RemoveDuplicatesFromSortedArray.java) | Easy | Accepted |
+| 704 | [Binary Search](0704-BinarySearch.java) | Easy | Accepted |
