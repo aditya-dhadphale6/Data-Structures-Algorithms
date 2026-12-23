@@ -10,3 +10,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 344 | [Reverse String](0344-ReverseString.java) | Easy | Accepted |
 | 242 | [Valid Anagram](0242-ValidAnagram.java) | Easy | Accepted |
 | 20 | [Valid Parentheses](0020-ValidParentheses.java) | Easy | Accepted |
+| 125 | [Valid Palindrome](0125-ValidPalindrome.java) | Easy | Accepted |
