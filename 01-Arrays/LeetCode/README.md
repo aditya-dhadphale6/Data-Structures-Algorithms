@@ -12,3 +12,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 704 | [Binary Search](0704-BinarySearch.java) | Easy | Accepted |
 | 217 | [Contains Duplicate](0217-ContainsDuplicate.java) | Easy | Accepted |
 | 88 | [Merge Sorted Array](0088-MergeSortedArray.java) | Easy | Accepted |
+| 136 | [Single Number](0136-SingleNumber.java) | Easy | Accepted |
