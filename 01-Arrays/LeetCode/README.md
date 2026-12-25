@@ -14,3 +14,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 88 | [Merge Sorted Array](0088-MergeSortedArray.java) | Easy | Accepted |
 | 136 | [Single Number](0136-SingleNumber.java) | Easy | Accepted |
 | 283 | [Move Zeroes](0283-MoveZeroes.java) | Easy | Accepted |
+| 643 | [Maximum Average Subarray I](0643-MaximumAverageSubarrayI.java) | Easy | Accepted |
