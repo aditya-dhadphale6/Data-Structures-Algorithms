@@ -13,3 +13,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 217 | [Contains Duplicate](0217-ContainsDuplicate.java) | Easy | Accepted |
 | 88 | [Merge Sorted Array](0088-MergeSortedArray.java) | Easy | Accepted |
 | 136 | [Single Number](0136-SingleNumber.java) | Easy | Accepted |
+| 283 | [Move Zeroes](0283-MoveZeroes.java) | Easy | Accepted |
