@@ -11,3 +11,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 242 | [Valid Anagram](0242-ValidAnagram.java) | Easy | Accepted |
 | 20 | [Valid Parentheses](0020-ValidParentheses.java) | Easy | Accepted |
 | 125 | [Valid Palindrome](0125-ValidPalindrome.java) | Easy | Accepted |
+| 3 | [Longest Substring Without Repeating Characters](0003-LongestSubstringWithoutRepeatingCharacters.java) | Medium | Accepted |
