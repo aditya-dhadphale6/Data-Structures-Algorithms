@@ -17,3 +17,4 @@ Each file is named with the problem number and follows the format in `../../PROB
 | 643 | [Maximum Average Subarray I](0643-MaximumAverageSubarrayI.java) | Easy | Accepted |
 | 268 | [Missing Number](0268-MissingNumber.java) | Easy | Accepted |
 | 35 | [Search Insert Position](0035-SearchInsertPosition.java) | Easy | Accepted |
+| 167 | [Two Sum II - Input Array Is Sorted](0167-TwoSumII.java) | Medium | Accepted |
